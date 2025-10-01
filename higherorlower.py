@@ -10,29 +10,34 @@ def userInput():
     return userNum
 
 def checkNumber(compNum, userNum):
-    if (userNum == compNum)
+    if (userNum == compNum):
         print("Guessed correctly!")
         return 'correct'
-    elif (userNum > compNum)
+    elif (userNum > compNum):
         print("You guessed too high")
         return 'too high'
-    elif (userNum < compNum)
+    elif (userNum < compNum):
         print("You guessed too low")
         return 'too low'
     
 
 def outputResult(outcome):
-    if (outcome == 'correct')
+    if (outcome == 'correct'):
         pass
     elif (outcome == 'high'):
         print("Choose a lower number")
     elif (outcome == 'low'):
         print("Choose a higher number")
     
->
-<
+
 def main():
-    pass
+    compNum = generateRandomNumber()
+    outcome = None
+
+    while outcome != 'correct':
+        userNum = userInput()
+        outcome = checkNumber(compNum, userNum)
+        outputResult(outcome)
 
 if (__name__ == "__main__"):
 
